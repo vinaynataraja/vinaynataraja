@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-Lead strategic data transformation initiatives at British Telecom as an Engineering Manager and Data Architect, delivering scalable cloud and on-premises data platforms. Designed and implemented Data Lake, Lakehouse, and Data Mesh architectures that accelerated enterprise analytics, machine learning, and AI adoption. Advancing expertise in AI Platform Architecture to build secure, scalable, and governed AI platforms.
+I am an Engineering Manager, Data Architect, and aspiring AI Architect with experience designing enterprise-scale data platforms across hybrid cloud environments. My expertise includes Data Lakes, Lakehouses, Data Mesh, data governance, and platform engineering, enabling advanced analytics, machine learning, and AI workloads. I am focused on architecting secure, scalable, and production-ready AI platforms, leveraging modern MLOps, governance frameworks, and trusted enterprise data assets.
 
 ```text
 Enterprise Data ──► Governed Data Platform ──► AI Enablement ──► Responsible AI
